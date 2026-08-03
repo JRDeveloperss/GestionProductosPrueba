@@ -14,7 +14,9 @@ namespace SistemaGestionProductos.SeleniumPruebas.Utilities
         {
             if (extent == null)
             {
-                string carpetaProyecto = AppContext.BaseDirectory;
+                string carpetaProyecto = Path.GetFullPath(
+    Path.Combine(AppContext.BaseDirectory, "..", "..", "..")
+);
 
                 string carpetaReportes = Path.Combine(
                     carpetaProyecto,

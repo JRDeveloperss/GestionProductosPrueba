@@ -99,8 +99,17 @@ namespace SistemaGestionProductos.SeleniumPruebas.Base
                     )
                 );
 
+                string carpetaProyecto = Path.GetFullPath(
+                    Path.Combine(
+                        AppContext.BaseDirectory,
+                        "..",
+                        "..",
+                        ".."
+                    )
+                );
+
                 string carpetaCapturas = Path.Combine(
-                    AppContext.BaseDirectory,
+                    carpetaProyecto,
                     "Screenshots"
                 );
 
