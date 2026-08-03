@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="Sistema de Gestión de Productos/Sistema de Gestión de Productos.csproj" />
+  <Project Path="SistemaGestionProductos.SeleniumPruebas/SistemaGestionProductos.SeleniumPruebas.csproj" Id="dcffbf54-a42a-47ff-9043-ace09cf95215" />
 </Solution>
