@@ -2,10 +2,12 @@
 using Microsoft.EntityFrameworkCore;
 using Sistema_de_Gestión_de_Productos.Data;
 using Sistema_de_Gestión_de_Productos.Models;
+using Microsoft.AspNetCore.Authorization;
 
 
 namespace SistemaGestiondeProductos_JeremyRubio.Controllers
 {
+    [Authorize]
     public class ProductosController : Controller
     {
         private readonly ApplicationDbContext _context;
